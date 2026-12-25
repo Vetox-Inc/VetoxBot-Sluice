@@ -5,6 +5,12 @@ and [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+## 1.2.0 - 2026-12-25
+
+This release is about refusals that come in floods, such as a rate-limit storm on one resource, a Cloudflare block or a
+client that keeps asking: each is bounded before it can turn into a ban of the IP. Upgrading needs no new setting. A
+client now sees every shared-scope 429 itself, so it has to honour `Retry-After`, as discord.js does.
+
 ### Changed
 
 - A shared-scope 429 reaches its client at once instead of being retried by Sluice, so the client's own backoff decides
